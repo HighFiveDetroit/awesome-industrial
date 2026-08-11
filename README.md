@@ -20,6 +20,7 @@ A curated list of Industry 4.0 research, popular events, open-source software pr
   - [Python](#python)
   - [TypeScript](#typescript)
 - [Open Source Projects](#open-source-projects)
+  - [Data Models](#data-models)
   - [Machine Vision](#machine-vision)
   - [Platforms](#platforms)
   - [Robotics](#robotics)
@@ -95,6 +96,10 @@ may very well, one day, become as popular as JavaScript itself.
 * [Introduction to D3](https://observablehq.com/@mitvis/introduction-to-d3) - by [Arvind Satyanarayan](https://twitter.com/arvindsatya1)
 
 ## Open Source Projects
+
+### Data Models
+
+* **[FoundryNet Canonical Schema](https://github.com/FoundryNet/canonical-schema)** [![License: MIT](https://img.shields.io/badge/License-MIT-orange)](https://spdx.org/licenses/MIT.html) [![FoundryNet Canonical Schema Repo](https://img.shields.io/badge/Link%20to-Code-red)](https://github.com/FoundryNet/canonical-schema) [![FoundryNet Canonical Schema Docs](https://img.shields.io/badge/Link%20to-Docs-blue)](https://github.com/FoundryNet/canonical-schema/blob/main/docs/FIELD_REFERENCE.md) - Open vocabulary for normalizing industrial equipment telemetry across manufacturers, with 366 canonical fields and 16,908 vendor tag mappings spanning 18 OEM families.
 
 ### Machine Vision
 
