@@ -111,6 +111,8 @@ may very well, one day, become as popular as JavaScript itself.
     * [ROS Q&A Forum](https://answers.ros.org/questions/) - Question and answer forum for newcomers to the Robot Operating System (ROS) project.
     * [ROS General Discussion Forum](https://discourse.ros.org/) - Discussion forum for news, help and other related topics about the Robot Operating System (ROS) open-source project.
     * [ROSCon](https://roscon.ros.org/) - Annual networking and educational conference for system developers of all experience levels (beginners to experts) that utilize the [Robot Operating System](https://www.ros.org/).
+* **[KUKA KRL Extension](https://github.com/LiskinLabs/kuka-krl-extension)** [![Marketplace](https://img.shields.io/badge/VS%20Code-Marketplace-blue)](https://marketplace.visualstudio.com/items?itemName=LiskinLabs.kuka-krl-extension) [![Open VSX](https://img.shields.io/badge/Open%20VSX-Registry-purple)](https://open-vsx.org/extension/LiskinLabs/kuka-krl-extension) [![Docs](https://img.shields.io/badge/Link%20to-Docs-blue)](https://liskinlabs.github.io/kuka-krl-extension/) - Professional IDE and development suite for KUKA Robot Language (KRL) and KSS 8.3–8.7, featuring complete AST parsing, industrial diagnostics, interactive logic flowcharts, and offline programming tools.
+    * [Documentation & Guides](https://liskinlabs.github.io/kuka-krl-extension/) - Documentation, installation tutorials, and feature references for KUKA robot programming in VS Code.
 
 ### Simulators
 
