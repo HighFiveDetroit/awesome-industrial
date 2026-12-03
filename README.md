@@ -160,6 +160,7 @@ used in the context of Industry 4.0.
 * [Awesome Big Data](https://github.com/onurakpolat/awesome-bigdata)
 * [Awesome Deep Learning](https://github.com/ChristosChristofidis/awesome-deep-learning)
 * [Awesome Computer Vision](https://github.com/jbhuang0604/awesome-computer-vision)
+* [Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai)
 * [Awesome Electronics](https://github.com/kitspace/awesome-electronics)
 * [Awesome Embedded](https://github.com/nhivp/Awesome-Embedded)
 * [Awesome Industrial Control System (ICS) Security](https://github.com/hslatman/awesome-industrial-control-system-security)
